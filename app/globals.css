@@ -1,0 +1,534 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Lora:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --navy: #0d2d4e;
+  --navy-d: #091e35;
+  --teal: #004D71;
+  --teal-d: #003a57;
+  --teal-xl: #e6f2f7;
+  --diag-blue: #3461c1;
+  --diag-blue-d: #1e3a8a;
+  --diag-blue-xl: #eff6ff;
+  --sky: #60a5fa;
+  --emerald: #059669;
+  --emerald-xl: #ecfdf5;
+  --red: #ef4444;
+  --red-xl: #fef2f2;
+  --amber: #f59e0b;
+  --amber-xl: #fffbeb;
+  --purple: #8b5cf6;
+  --purple-xl: #f5f3ff;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50: #f8fafc;
+  --border: #e4e4e7;
+  --white: #ffffff;
+  --text-body: #4b5563;
+  --background: #f7f9fc;
+  --foreground: #0d2d4e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: #0d2d4e;
+  --color-navy-d: #091e35;
+  --color-teal: #004D71;
+  --color-teal-d: #003a57;
+  --color-teal-xl: #e6f2f7;
+  --color-diag-blue: #3461c1;
+  --color-diag-blue-d: #1e3a8a;
+  --color-diag-blue-xl: #eff6ff;
+  --color-emerald: #059669;
+  --color-emerald-xl: #ecfdf5;
+  --color-amber: #f59e0b;
+  --color-amber-xl: #fffbeb;
+  --color-purple-xl: #f5f3ff;
+  --color-red-xl: #fef2f2;
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Lora', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Hide scrollbar for horizontal scroll areas */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ===== MOBILE RESPONSIVE CLASSES ===== */
+
+/* Hero heading */
+.hero-heading {
+  font-size: 2.5rem;
+}
+
+/* Card grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+/* Detail hero grid */
+.detail-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Detail hero image */
+.detail-hero-image {
+  display: block;
+}
+
+/* Detail main content */
+.detail-content-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Lab card layout */
+.lab-card-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+/* Lab card info row */
+.lab-card-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+/* Lab card perks grid */
+.lab-card-perks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+/* Normal range table */
+.normal-range-table {
+  width: 100%;
+  font-size: 0.875rem;
+  border-collapse: collapse;
+}
+
+/* Symptoms grid */
+.symptoms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+/* Popular tests grid */
+.popular-tests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+/* Price CTA bar */
+.price-cta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Hero chips row */
+.hero-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Info chips row */
+.info-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Sticky mobile CTA - hidden on desktop, shown on mobile */
+.mobile-sticky-cta {
+  display: none;
+}
+
+/* Tab buttons container */
+.tab-container {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Package detail two-column */
+.package-two-col {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Package sidebar */
+.package-sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+/* Header nav - hide on mobile */
+.desktop-nav {
+  display: flex;
+}
+.desktop-logo {
+  display: flex;
+}
+.mobile-menu-button {
+  display: none;
+}
+.mobile-nav {
+  display: none;
+}
+.phone-button {
+  display: flex;
+}
+.login-link {
+  display: inline-flex;
+}
+.register-button {
+  display: inline-flex;
+}
+
+/* Disease tags row */
+.disease-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* FAQ answer section */
+.faq-answer {
+  padding: 1.25rem;
+}
+
+/* Bottom CTA */
+.bottom-cta-heading {
+  font-size: 28px;
+}
+
+/* ===== BOOKING MODAL ANIMATION ===== */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.booking-modal {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* ===== TABLET BREAKPOINT (768px) ===== */
+@media (max-width: 768px) {
+  /* Hero */
+  .hero-heading {
+    font-size: 1.75rem !important;
+  }
+
+  /* Grids → responsive */
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
+    gap: 1rem !important;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+  .stats-grid p {
+    word-break: break-word !important;
+  }
+  .detail-hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  .detail-hero-image {
+    display: none !important;
+  }
+  .detail-content-wrapper {
+    padding: 1.25rem 0.75rem !important;
+  }
+
+  /* Lab cards — stack price & button below on mobile */
+  .lab-card-inner {
+    flex-wrap: wrap !important;
+    gap: 0.5rem !important;
+  }
+  .lab-card-info {
+    width: 100% !important;
+  }
+  .lab-card-perks {
+    grid-template-columns: 1fr !important;
+    gap: 0.25rem !important;
+  }
+  /* Lab card row 2: wrap tags, price, button on mobile */
+  .lab-card-row2 {
+    flex-wrap: wrap !important;
+    padding-left: 0 !important;
+    gap: 0.375rem !important;
+  }
+  .lab-card-row2 > div:first-child {
+    width: 100% !important;
+    flex: unset !important;
+  }
+
+  /* Tables */
+  .normal-range-table {
+    font-size: 0.75rem !important;
+  }
+  .normal-range-table th,
+  .normal-range-table td {
+    padding: 0.5rem 0.375rem !important;
+  }
+
+  /* Symptom / popular grids */
+  .symptoms-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+  .popular-tests-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Price CTA bar stacks */
+  .price-cta-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    text-align: center !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Chips smaller gap & wrapping */
+  .hero-chips-row {
+    gap: 0.5rem !important;
+  }
+  .info-chips {
+    gap: 0.375rem !important;
+  }
+  .info-chips > div,
+  .info-chips > span {
+    font-size: 0.7rem !important;
+    padding: 0.3rem 0.6rem !important;
+  }
+
+  /* Mobile sticky CTA visible */
+  .mobile-sticky-cta {
+    display: flex !important;
+  }
+  /* Add bottom padding so footer isn't hidden behind sticky CTA */
+  .detail-page-wrapper {
+    padding-bottom: 5rem !important;
+  }
+
+  /* Tabs full width */
+  .tab-container {
+    width: 100% !important;
+  }
+  .tab-container button {
+    flex: 1 !important;
+    padding: 0.625rem 0.5rem !important;
+    font-size: 13px !important;
+  }
+
+  /* Package detail stacks */
+  .package-two-col {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+    padding: 0 1rem 2rem !important;
+  }
+  .package-sidebar {
+    position: static !important;
+  }
+
+  /* Header: hide desktop nav, show hamburger */
+  .desktop-nav {
+    display: none !important;
+  }
+  .login-link {
+    display: none !important;
+  }
+  .register-button {
+    display: none !important;
+  }
+  .mobile-menu-button {
+    display: flex !important;
+  }
+
+  /* Disease tags */
+  .disease-tags {
+    gap: 0.375rem !important;
+  }
+  .disease-tags > span {
+    font-size: 0.8rem !important;
+    padding: 0.4rem 0.8rem !important;
+  }
+
+  /* FAQ */
+  .faq-answer {
+    padding: 1rem 0.75rem !important;
+    font-size: 0.9rem !important;
+  }
+
+  /* Bottom CTA */
+  .bottom-cta-heading {
+    font-size: 22px !important;
+  }
+
+  /* Booking Modal */
+  .booking-modal {
+    max-width: 100% !important;
+    border-radius: 1.25rem 1.25rem 0 0 !important;
+  }
+  .booking-form-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Category filter scrollable */
+  .category-filters {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .category-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Footer */
+  .footer-top {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+  }
+  .footer-links {
+    gap: 0.375rem 0.5rem !important;
+  }
+}
+
+/* ===== SMALL PHONE BREAKPOINT (480px) ===== */
+@media (max-width: 480px) {
+  .hero-heading {
+    font-size: 1.35rem !important;
+  }
+  .card-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.875rem !important;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem !important;
+  }
+  .stats-grid > div p:first-child {
+    font-size: 16px !important;
+  }
+  .stats-grid > div p:last-child {
+    font-size: 11px !important;
+  }
+  .bottom-cta-heading {
+    font-size: 18px !important;
+  }
+  .hero-chips-row {
+    gap: 0.375rem !important;
+  }
+  .hero-chips-row > div {
+    font-size: 12px !important;
+    gap: 0.25rem !important;
+  }
+  .symptoms-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem !important;
+  }
+  .symptoms-grid > div {
+    padding: 1rem !important;
+  }
+  .symptoms-grid > div > div:first-child {
+    font-size: 1.5rem !important;
+  }
+  .symptoms-grid > div > p {
+    font-size: 0.8rem !important;
+  }
+}
