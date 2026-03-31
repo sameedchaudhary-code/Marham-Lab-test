@@ -135,6 +135,7 @@ export default function DiagnosticPage() {
             margin: '0 auto',
             position: 'relative',
             zIndex: 1,
+            textAlign: 'center',
           }}
         >
           {/* Label Badge */}
@@ -176,6 +177,8 @@ export default function DiagnosticPage() {
               color: 'rgba(255, 255, 255, 0.85)',
               margin: '0 0 2rem 0',
               maxWidth: '600px',
+              marginLeft: 'auto',
+              marginRight: 'auto',
             }}
           >
             Compare prices from top labs. Book online with home sample collection.
@@ -206,6 +209,7 @@ export default function DiagnosticPage() {
               flexWrap: 'wrap',
               gap: '1rem',
               alignItems: 'center',
+              justifyContent: 'center',
             }}
           >
             {[
