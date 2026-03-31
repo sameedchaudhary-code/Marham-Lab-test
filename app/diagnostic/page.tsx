@@ -182,7 +182,12 @@ export default function DiagnosticPage() {
           </p>
 
           {/* Search Bar */}
-          <div style={{ marginBottom: '2rem', maxWidth: '500px' }}>
+          <div
+            style={{
+              margin: '0 auto 2rem',
+              maxWidth: '500px',
+            }}
+          >
             <SearchBar
               onSearch={setSearchQuery}
               placeholder={
